@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo Velatella</title>
+  <link href="https://fonts.googleapis.com/css2?family=Courgette&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+ <style>
+  :root {
+    --color-primary: #6B4226;
+    --color-secondary: #D1A074;
+  }
+
+  body {
+    background-image: url('https://www.transparenttextures.com/patterns/wood-pattern.png');
+    background-color: #ead4b2;
+    background-repeat: repeat;
+    background-size: auto;
+  }
+
+
+
+
+
+
+   /* ======== ENCABEZADO AJUSTE FINO ======== */
+  .velatella-hero {
+    background-image: url("C:\\Users\\david\\OneDrive\\Escritorio\\Velatella\\logo_velatella.jpg");
+    background-size: contain;          
+    background-position: center top;   
+    background-repeat: no-repeat;
+    min-height: 555px;                 /* 🔽 antes 640px → reduce altura un poco */
+    border-bottom: 4px solid #d1a074;
+    background-color: #faf3e0;
+    display: block;
+    position: relative;
+    z-index: 1;
+    margin-bottom: 40px;
+  }
+
+
+  /* ======== TITULOS Y COLORES ======== */
+  h2.text-primary {
+    color: var(--color-primary);
+    border-color: var(--color-secondary);
+  }
+
+  .border-primary {
+    border-color: var(--color-primary);
+  }
+
+  .border-secondary {
+    border-color: var(--color-secondary);
+  }
+
+  /* ======== ESTRUCTURA (para que el footer se pegue abajo) ======== */
+  html, body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+
+  main {
+    flex: 1;
+  }
+</style>
+
+</head>
+
+<body>
+
+    <header class="velatella-hero"></header>
+
+    <!-- Sección de Productos en Cuadrícula -->
+    <main class="max-w-7xl mx-auto p-6 lg:p-10">
+        <h2
+            class="text-4xl font-extrabold mb-8 text-center text-primary border-b-4 border-secondary pb-3 inline-block mx-auto">
+            Nuestras Creaciones Artesanales</h2>
+
+        <div id="catalogo-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+
+            <!-- PRODUCTO 1: Amigo Fiel -->
+            <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+                <!-- FIX: Se cambia object-cover por object-contain en la imagen para asegurar que se vea completa. -->
+                <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                    <img src="C:\Users\david\OneDrive\Escritorio\Velatella\amigo fiel.jpg" alt="Vela Osito Hipopótamo"
+                        class="w-full h-full object-contain rounded-lg">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl title-name mb-2">Amigo Fiel</h3>
+                    <p class="text-sm text-gray-700 mb-4">Un pequeño tesoro lleno de ternura. Ideal para los amantes de
+                        las mascotas o para regalar un detalle que evoca el calor del hogar y la amistad incondicional.
+                    </p>
+                    <ul class="text-sm space-y-1 text-gray-700">
+                        <li><span class="font-semibold text-primary">Aroma:</span> Vainilla y chocolate. Fragancia de acuerdo a pedido</li>
+                        <li><span class="font-semibold text-primary">Material:</span> Cera de soja, color, pabilo encerado, fragancia y envase acrílico.
+                        </li>
+                    </ul>
+                    <div class="mt-4 text-right">
+                        <span class="text-xl text-primary font-bold">$4.80</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 2: Peonía -->
+            <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+                <!-- FIX: Se cambia object-cover por object-contain. -->
+                <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                    <img src="C:\Users\david\OneDrive\Escritorio\Velatella\Peonia.jpg" alt="Vela Peonía Fucsia"
+                        class="w-full h-full object-contain rounded-lg">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl title-name mb-2">Peonía</h3>
+                    <p class="text-sm text-gray-700 mb-4">Un diseño que captura la belleza y opulencia de la flor de
+                        peonía en un intenso tono fucsia. Es una pieza de decoración majestuosa que desprende una
+                        fragancia floral exótica.</p>
+                    <ul class="text-sm space-y-1 text-gray-700">
+                        <li><span class="font-semibold text-primary">Aroma:</span> Jazmin. Fragancia de acuerdo a pedido</li>
+                        <li><span class="font-semibold text-primary">Material:</span> Cera de soja, color, pabilo encerado y fragancia</li>
+                    </ul>
+                    <div class="mt-4 text-right">
+                        <span class="text-xl text-primary font-bold">$6.00</span>
+                    </div>
+                </div>
+            </div>
+            <!-- PRODUCTO 3: Dulce mermelada -->
+            <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+                <!-- FIX: Se cambia object-cover por object-contain. -->
+                <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                    <img src="C:\Users\david\OneDrive\Escritorio\Velatella\Mermelada.jpg" alt="Gel Aromático Frasco Hexagonal"
+                        class="w-full h-full object-contain rounded-lg">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl title-name mb-2">Dulce mermelada</h3>
+                    <p class="text-sm text-gray-700 mb-4">No solo un aroma, sino una experiencia sensorial. Este gel
+                        aromático de liberación lenta es perfecto para espacios pequeños. La tapa de tela rústica añade
+                        un toque artesanal.</p>
+                    <ul class="text-sm space-y-1 text-gray-700">
+                        <li><span class="font-semibold text-primary">Aroma:</span> Frutilla. Fragancia de acuerdo a pedido</li>
+                        <li><span class="font-semibold text-primary">Material:</span> Cera de soja, color, pabilo encerado y fragancia</li>
+                    </ul>
+                    <div class="mt-4 text-right">
+                        <span class="text-xl text-primary font-bold">$8.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 4: Pasión y Equilibrio -->
+            <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+                <!-- FIX: Se cambia object-cover por object-contain. -->
+                <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                    <img src="C:\Users\david\OneDrive\Escritorio\Velatella\Pasión y Equilibrio.jpg" alt="Vela con Banda Roja"
+                        class="w-full h-full object-contain rounded-lg">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl title-name mb-2">Pasión y Equilibrio</h3>
+                    <p class="text-sm text-gray-700 mb-4">Un diseño moderno y minimalista que combina la pureza de la
+                        cera blanca con la audacia de una franja de color. Su fragancia vibrante es ideal para energizar
+                        el ambiente y enfocarse.</p>
+                    <ul class="text-sm space-y-1 text-gray-700">
+                        <li><span class="font-semibold text-primary">Aroma:</span> Vainilla y fresa. Fragancia de acuerdo a pedido </li>
+                        <li><span class="font-semibold text-primary">Material:</span> Cera de soja, color, pabilo encerado y fragancia</li>
+                    </ul>
+                    <div class="mt-4 text-right">
+                        <span class="text-xl text-primary font-bold">$10.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 5: Capricho de Invierno -->
+            <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+                <!-- FIX: Se cambia object-cover por object-contain. -->
+                <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                    <img src="C:\Users\david\OneDrive\Escritorio\Velatella\Capricho de Invierno.jpg" alt="Vela Taza de Chocolate"
+                        class="w-full h-full object-contain rounded-lg">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl title-name mb-2">Capricho de Invierno</h3>
+                    <p class="text-sm text-gray-700 mb-4">La vela perfecta para los amantes de lo dulce. Su apariencia
+                        irresistible de chocolate caliente y malvaviscos genera una atmósfera de calidez y placer.</p>
+                    <ul class="text-sm space-y-1 text-gray-700">
+                        <li><span class="font-semibold text-primary">Aroma:</span> Chocolate y Moca. Fragancia de acuerdo a pedido</li>
+                        <li><span class="font-semibold text-primary">Material:</span> Cera de soja, color, pabilo encerado, taza de vidrio y fragancia</li>
+                    </ul>
+                    <div class="mt-4 text-right">
+                        <span class="text-xl text-primary font-bold">$14.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 6: Brisa Ártica -->
+            <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+                <!-- FIX: Se cambia object-cover por object-contain. -->
+                <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                    <img src="C:\Users\david\OneDrive\Escritorio\Velatella\Brisa Ártica.jpg" alt="Vela Brisa Ártica (Trozos Rojos)"
+                        class="w-full h-full object-contain rounded-lg">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl title-name mb-2">Brisa Ártica</h3>
+                    <p class="text-sm text-gray-700 mb-4">Una vela refrescante y cristalina que simula un cóctel helado.
+                        Su diseño visualmente impactante se complementa con una fragancia limpia y revitalizante.</p>
+                    <ul class="text-sm space-y-1 text-gray-700">
+                        <li><span class="font-semibold text-primary">Aroma:</span> Caramelo y chocolate. Fragancia de acuerdo a pedido</li>
+                        <li><span class="font-semibold text-primary">Material:</span> Cera de soja, color, pabilo encerado, copa de vidrio y fragancia</li>
+                    </ul>
+                    <div class="mt-4 text-right">
+                        <span class="text-xl text-primary font-bold">$10.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 7: Esencia Floral Aurora -->
+            <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+                <!-- Ya usaba object-contain, que es correcto para botellas altas -->
+                <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                    <img src="C:\Users\david\OneDrive\Escritorio\Velatella\Esencia Floral Aurora.jpg"
+                        alt="Esencia Floral Aurora (Botella con Flores)"
+                        class="w-full h-full object-contain rounded-lg">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl title-name mb-2">Esencia Floral Aurora</h3>
+                    <p class="text-sm text-gray-700 mb-4">Un sofisticado ambientador, ideal para añadir un toque
+                        de elegancia. Las delicadas flores flotantes y el aroma sutil crean un ambiente romántico y
+                        primaveral.</p>
+                    <ul class="text-sm space-y-1 text-gray-700">
+                        <li><span class="font-semibold text-primary">Aroma:</span> Jazmin. Fragancia de acuerdo a pedido</li>
+                        <li><span class="font-semibold text-primary">Material:</span> Cera de soja, cera en gel, pabilo encerado, envase de vidrio y fragancia</li>
+                    </ul>
+                    <div class="mt-4 text-right">
+                        <span class="text-xl text-primary font-bold">$4.50</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 8: Set Jardín de Rosas -->
+            <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+                <!-- FIX: Se cambia object-cover por object-contain. -->
+                <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                    <img src="C:\Users\david\OneDrive\Escritorio\Velatella\Set Jardín de Rosas.jpg" alt="Set Jardín de Rosas (Cuenco)"
+                        class="w-full h-full object-contain rounded-lg">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl title-name mb-2">Set Jardín de Rosas</h3>
+                    <p class="text-sm text-gray-700 mb-4">Un set decorativo exquisito que combina mini-velas en forma de
+                        rosa con elementos botánicos secos. El regalo perfecto o el centro de mesa ideal para crear una
+                        atmósfera suave y elegante.</p>
+                    <ul class="text-sm space-y-1 text-gray-700">
+                        <li><span class="font-semibold text-primary">Aroma:</span> Rosas. Fragancia de acuerdo a pedido</li>
+                        <li><span class="font-semibold text-primary">Material:</span> Cera de soja, pabilo encerado, flores secas, envase acrílico y fragancia</li>
+                    </ul>
+                    <div class="mt-4 text-right">
+                        <span class="text-xl text-primary font-bold">$6.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 9: Noche de Lujo -->
+            <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+                <!-- FIX: Se cambia object-cover por object-contain. -->
+                <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                    <img src="C:\Users\david\OneDrive\Escritorio\Velatella\Noche de Lujo.jpg"
+                        alt="Vela Noche de Lujo (Vasos Tipo Whisky)" class="w-full h-full object-contain rounded-lg">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl title-name mb-2">Noche de Lujo</h3>
+                    <p class="text-sm text-gray-700 mb-4">Inspirada en la sofisticación de un buen whisky, esta vela
+                        ofrece un diseño elegante y una fragancia profunda y masculina. Ideal para estudios y salones.
+                    </p>
+                    <ul class="text-sm space-y-1 text-gray-700">
+                        <li><span class="font-semibold text-primary">Aroma:</span> Jack Daniels</li>
+                        <li><span class="font-semibold text-primary">Material:</span> Cera de soja, pabilo encerado, flores secas, envase acrílico y fragancia</li>
+                    </ul>
+                    <div class="mt-4 text-right">
+                        <span class="text-xl text-primary font-bold">$10.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 10: Osito de Celebración -->
+            <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+                <!-- FIX: Se cambia object-cover por object-contain. -->
+                <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                    <img src="C:\Users\david\OneDrive\Escritorio\Velatella\Osito de Celebración.jpg" alt="Vela Osito de Celebración"
+                        class="w-full h-full object-contain rounded-lg">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl title-name mb-2">Osito de Celebración</h3>
+                    <p class="text-sm text-gray-700 mb-4">Una miniatura encantadora, perfecta como topper de pastel o
+                        recuerdo de evento. Un detalle dulce y memorable para bautizos, baby showers o cumpleaños.</p>
+                    <ul class="text-sm space-y-1 text-gray-700">
+                        <li><span class="font-semibold text-primary">Aroma:</span> Chocolate y vainilla. Fragancia de acuerdo a pedido</li>
+                        <li><span class="font-semibold text-primary">Material:</span> Cera de soja, pabilo encerado, envase acrílico, color y fragancia</li>
+                    </ul>
+                    <div class="mt-4 text-right">
+                        <span class="text-xl text-primary font-bold">$4.80</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 11: Delicia de Cupcake -->
+            <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+                <!-- FIX: Se cambia object-cover por object-contain. -->
+                <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                    <img src="C:\Users\david\OneDrive\Escritorio\Velatella\Delicia de Cupcake.jpg"
+                        class="w-full h-full object-contain rounded-lg">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl title-name mb-2">Delicia de Cupcake</h3>
+                    <p class="text-sm text-gray-700 mb-4">Velas hiperrealistas con apariencia de postre. El doble de
+                        dulzura sin calorías. Son ideales para regalar a los amantes de la repostería y los aromas
+                        golosos.</p>
+                    <ul class="text-sm space-y-1 text-gray-700">
+                        <li><span class="font-semibold text-primary">Aroma:</span> Caramelo y Chocolate. </li>
+                        <li><span class="font-semibold text-primary">Material:</span> Cera de soja, pabilo encerado, color y fragancia</li>
+                    </ul>
+                    <div class="mt-4 text-right">
+                        <span class="text-xl text-primary font-bold">$7.00</span>
+                    </div>
+                </div>
+            </div>
+            <!-- PRODUCTO 12: Lámpara de Botella (DESTACADO RÚSTICO) -->
+            <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+                <!-- FIX: Se cambia object-cover por object-contain. -->
+                <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                    <img src="C:\Users\david\OneDrive\Escritorio\Velatella\Lámpara de Botella.jpg" alt="Lámpara de Botella Reciclada"
+                        class="w-full h-full object-contain rounded-lg">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl title-name mb-2">Lámpara de Botella Reciclada</h3>
+                    <p class="text-sm text-gray-700 mb-4">Una pieza de decoración artesanal única.
+                        Transformamos botellas de vidrio seleccionadas en lámparas de mesa, uniendo sostenibilidad y
+                        diseño moderno.</p>
+                    
+                    <div class="mt-4 text-right">
+                        <span class="text-xl text-primary font-bold">desde $35.00 dependiendo de la botella</span>
+                    </div>
+                </div>
+            </div>
+        
+
+            <!-- PRODUCTO 14: Corazón de Lavanda -->
+            <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+                <!-- Ya usaba object-contain, que es correcto. -->
+                <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                    <img src="C:\Users\david\OneDrive\Escritorio\Velatella\Corazón de Lavanda.jpg" alt="Vela Corazón de Lavanda"
+                        class="w-full h-full object-contain rounded-lg">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl title-name mb-2">Corazón de Lavanda</h3>
+                    <p class="text-sm text-gray-700 mb-4">Un diseño delicado, ideal para crear un ambiente de calma y
+                        relax. El corazón de lavanda se asienta sobre cera blanca de soja, combinando lo estético con lo
+                        funcional.</p>
+                    <ul class="text-sm space-y-1 text-gray-700">
+                        <li><span class="font-semibold text-primary">Aroma:</span> Lavanda y Vainilla. Fragancia de acuerdo a pedido</li>
+                        <li><span class="font-semibold text-primary">Uso:</span> Aromaterapia, relajación</li>
+                        <li><span class="font-semibold text-primary">Material:</span> Cera de soja, pabilo encerado, envase acrílico, color y fragancia</li>
+                    </ul>
+                    <div class="mt-4 text-right">
+                        <span class="text-xl text-primary font-bold">$7.50</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 15: Infusión de Canela -->
+            <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+                <!-- FIX: Se cambia object-cover por object-contain. -->
+                <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                    <img src="C:\Users\david\OneDrive\Escritorio\Velatella\Infusión de Canela.jpg" alt="Vela Infusión de Canela"
+                        class="w-full h-full object-contain rounded-lg">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl title-name mb-2">Infusión de Canela</h3>
+                    <p class="text-sm text-gray-700 mb-4">Una vela con aroma a canela crea un ambiente acogedor y hogareño, perfecto para las
+                        noches frías.</p>
+                    <ul class="text-sm space-y-1 text-gray-700">
+                        <li><span class="font-semibold text-primary">Aroma:</span> Canela</li>
+                        <li><span class="font-semibold text-primary">Material:</span> Cera de soja, pabilo encerado, envase de vidrio, ramas de canela y fragancia</li>
+                    </ul>
+                    <div class="mt-4 text-right">
+                        <span class="text-xl text-primary font-bold">$10.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRODUCTO 16: Nenúfar Sereno (Se renumera de 15 a 16) -->
+            <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+                <!-- FIX: Se cambia object-cover por object-contain. -->
+                <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                    <img src="C:\Users\david\OneDrive\Escritorio\Velatella\Nenúfar Sereno.jpg" alt="Vela Nenúfar Sereno"
+                        class="w-full h-full object-contain rounded-lg">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl title-name mb-2">Nenúfar Sereno</h3>
+                    <p class="text-sm text-gray-700 mb-4">La pieza central perfecta para cualquier evento. Estas **velas
+                        flotantes** en forma de flor giran suavemente sobre el agua, creando un efecto de luz mágica y
+                        un ambiente de paz. Ideales para fuentes, jarrones y centros de mesa.</p>
+                    <ul class="text-sm space-y-1 text-gray-700">
+                        <li><span class="font-semibold text-primary">Aroma:</span> Fragancia de acuerdo a pedido </li>
+                        <li><span class="font-semibold text-primary">Material:</span> Cera de soja, pabilo encerado, fragancia y color</li>
+                    </ul>
+                    <div class="mt-4 text-right">
+                        <span class="text-xl text-primary font-bold">$1.25</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- NUEVO PRODUCTO 17: Brisa Herbal del Bosque (Imagen nueva) -->
+            <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+                <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                    <img src="C:\Users\david\OneDrive\Escritorio\Velatella\Brisa Herbal del Bosque.jpg" alt="Promesa al Amanecer"
+                        class="w-full h-full object-contain rounded-lg">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl title-name mb-2">Promesa al Amanecer</h3>
+                    <p class="text-sm text-gray-700 mb-4">Una vela que celebra la generosidad y el afecto. Diseño
+                        artesanal de una flor envuelta en papel que evoca un regalo sincero. Transmite una sensación de
+                        calidez y romanticismo. Perfecta como detalle para ocasiones especiales.</p>
+                    <ul class="text-sm space-y-1 text-gray-700">
+                        <li><span class="font-semibold text-primary">Aroma:</span> Rosa</li>
+                        <li><span class="font-semibold text-primary">Material:</span> Cera de Soja, pabilo encerado, color y elementos decorativos</li>
+                    </ul>
+                    <div class="mt-4 text-right">
+                        <span class="text-xl text-primary font-bold">$2.50</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- NUEVO PRODUCTO 18: Cielo Nocturno (Imagen nueva) -->
+            <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+                <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                    <img src="C:\Users\david\OneDrive\Escritorio\Velatella\Cielo Nocturno.jpg" alt="Rubí Helado"
+                        class="w-full h-full object-contain rounded-lg">
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl title-name mb-2">Rubí Helado</h3>
+                    <p class="text-sm text-gray-700 mb-4">Una experiencia visual vibrante. Esta vela de gel transparente simula un refrescante cóctel. Crea un efecto moderno y dulce.
+                        Ideal para decorar y añadir un toque de color.</p>
+                    <ul class="text-sm space-y-1 text-gray-700">
+                        <li><span class="font-semibold text-primary">Aroma:</span> Hoja de violeta glamour. Fragancia de acuerdo a pedido
+                        </li>
+                        </li>
+                        <li><span class="font-semibold text-primary">Material:</span> Cera de Gel, cera de soja, pabilo encerado, color y fragancia.
+                        </li>
+                    </ul>
+                    <div class="mt-4 text-right">
+                        <span class="text-xl text-primary font-bold">$8.00</span>
+                    </div>
+                </div>
+            </div>
+            <!-- PRODUCTO 19: Árbol de Navidad -->
+        <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+            <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                <img src="C:\Users\david\OneDrive\Escritorio\Velatella\arbol_de_navidad.png"
+                alt="Vela Árbol de Navidad" class="w-full h-full object-contain rounded-lg">
+            </div>
+            <div class="p-6">
+                <h3 class="text-2xl title-name mb-2">Árbol de Navidad</h3>
+                <p class="text-sm text-gray-700 mb-4">
+                Inspirada en la calidez de la temporada, esta vela con forma de árbol combina el espíritu navideño con una fragancia
+                envolvente que evoca hogar y alegría. Ideal para decorar o regalar.
+                </p>
+                <ul class="text-sm space-y-1 text-gray-700">
+                <li><span class="font-semibold text-primary">Aroma:</span> Dulces pascuas</li>
+                <li><span class="font-semibold text-primary">Material:</span> Cera de soja, pabilo encerado, envase de vidrio color verde navideño y lazo de tela</li>
+                </ul>
+                <div class="mt-4 text-right">
+                <span class="text-xl text-primary font-bold">$10</span>
+                </div>
+            </div>
+        </div>
+        <!-- PRODUCTO 20: Flores del Atardecer -->
+        <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+            <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                <img src="C:\Users\david\OneDrive\Escritorio\Velatella\arreglo flores pequeño.png"
+                alt="Vela Flores del Atardecer" class="w-full h-full object-contain rounded-lg">
+            </div>
+            <div class="p-6">
+                <h3 class="text-2xl title-name mb-2">Flores del Atardecer</h3>
+                <p class="text-sm text-gray-700 mb-4">
+                Inspirada en los campos floridos al caer la tarde, esta delicada vela combina tonos cálidos y una fragancia suave,
+                ideal para momentos de calma y contemplación.
+                </p>
+                <ul class="text-sm space-y-1 text-gray-700">
+                <li><span class="font-semibold text-primary">Aroma:</span> Bergamota. Fragancia de acuerdo a pedido </li>
+                <li><span class="font-semibold text-primary">Material:</span> Cera de soja, pabilo encerado, flores secas naturales, envase de vidrio y cuerda rústica de yute</li>
+                </ul>
+                <div class="mt-4 text-right">
+                <span class="text-xl text-primary font-bold">$3</span>
+                </div>
+            </div>
+        </div>
+        <!-- PRODUCTO 21: Corazón Enamorado -->
+        <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+            <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                <img src="C:\Users\david\OneDrive\Escritorio\Velatella\corazon.png"
+                alt="Vela Corazón Enamorado" class="w-full h-full object-contain rounded-lg">
+            </div>
+            <div class="p-6">
+                <h3 class="text-2xl title-name mb-2">Corazón Enamorado</h3>
+                <p class="text-sm text-gray-700 mb-4">
+                    Una vela en forma de corazón que simboliza el amor puro. Su aroma dulce y su textura artesanal la hacen perfecta
+                    para regalar o acompañar un ambiente romántico.
+                </p>
+                <ul class="text-sm space-y-1 text-gray-700">
+                    <li><span class="font-semibold text-primary">Aroma:</span> Frutos rojos y vainilla</li>
+                    <li><span class="font-semibold text-primary">Material:</span> Cera de soja, color rosado intenso, fragancia artesanal</li>
+                </ul>
+                <div class="mt-4 text-right">
+                    <span class="text-xl text-primary font-bold">$5.50</span>
+                </div>
+            </div>
+        </div>
+        <!-- PRODUCTO 22: Corazones Navideños -->
+        <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+            <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                <img src="C:\Users\david\OneDrive\Escritorio\Velatella\corazones_navidad.png"
+                alt="Vela Corazones Navideños" class="w-full h-full object-contain rounded-lg">
+            </div>
+            <div class="p-6">
+                <h3 class="text-2xl title-name mb-2">Corazones Navideños</h3>
+                <p class="text-sm text-gray-700 mb-4">
+                    Una fusión perfecta de color, aroma y espíritu festivo. Ideal para ambientar cenas navideñas o como un regalo lleno
+                    de ternura y estilo artesanal.
+                </p>
+                <ul class="text-sm space-y-1 text-gray-700">
+                    <li><span class="font-semibold text-primary">Aroma:</span> Fresa y menta</li>
+                    <li><span class="font-semibold text-primary">Material:</span> Cera de soja, pabilo encerado, combinación verde y rojo, fragancia artesanal</li>
+                </ul>
+                <div class="mt-4 text-right">
+                    <span class="text-xl text-primary font-bold">$7.20</span>
+                </div>
+            </div>
+        </div>
+        <!-- PRODUCTO 23: Ositos --> 
+        <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+            <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                <img src="C:\Users\david\OneDrive\Escritorio\Velatella\Ositos_celeste_rosa.png"
+                    alt="Vela Osito Celeste" class="w-full h-full object-contain rounded-lg">
+            </div>
+            <div class="p-6">
+                <h3 class="text-2xl title-name mb-2">Ositos </h3>
+                <p class="text-sm text-gray-700 mb-4">
+                    Una pieza dulce y tierna que evoca la inocencia. Ideal para habitaciones infantiles o recuerdos.
+                    Su tono celeste y rosa suave aportan calma y pureza al ambiente.
+                </p>
+                <ul class="text-sm space-y-1 text-gray-700">
+                    <li><span class="font-semibold text-primary">Aroma:</span> Baby johnson</li>
+                    <li><span class="font-semibold text-primary">Material:</span> Cera de soja, pabilo encerado, fragancia, color y lazo de tela azul</li>
+                </ul>
+                <div class="mt-4 text-right">
+                    <span class="text-xl text-primary font-bold">$6.00</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 25: Hombre de Jengibre --> 
+        <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+            <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                <img src="C:\Users\david\OneDrive\Escritorio\Velatella\hombre_de_jengibre.png"
+                    alt="Vela Hombre de Jengibre" class="w-full h-full object-contain rounded-lg">
+            </div>
+            <div class="p-6">
+                <h3 class="text-2xl title-name mb-2">Hombre de Jengibre</h3>
+                <p class="text-sm text-gray-700 mb-4">
+                    Wax melts inspirados en la magia navideña, esta vela artesanal captura la esencia del pan de jengibre recién horneado. 
+                    Un aroma cálido que envuelve el hogar con dulzura y nostalgia.
+                </p>
+                <ul class="text-sm space-y-1 text-gray-700">
+                    <li><span class="font-semibold text-primary">Aroma:</span> Galleta de jengibre.</li>
+                    <li><span class="font-semibold text-primary">Material:</span> Cera de soja,fragancia y color</li>
+                </ul>
+                <div class="mt-4 text-right">
+                    <span class="text-xl text-primary font-bold">$4.36 Valor depende del pedido</span>
+                </div>
+            </div>
+        </div>
+        <!-- PRODUCTO 26: Plato Árboles Navideños --> 
+        <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+            <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                <img src="C:\Users\david\OneDrive\Escritorio\Velatella\plato_arboles.png"
+                    alt="Vela Plato Árboles Navideños" class="w-full h-full object-contain rounded-lg">
+            </div>
+            <div class="p-6">
+                <h3 class="text-2xl title-name mb-2">Paisaje Navideño</h3>
+                <p class="text-sm text-gray-700 mb-4">
+                    Este conjunto de velas en forma de árbol combina el espíritu navideño con un toque rústico y hogareño. 
+                    Su presentación en plato artesanal crea una atmósfera cálida y festiva.
+                </p>
+                <ul class="text-sm space-y-1 text-gray-700">
+                    <li><span class="font-semibold text-primary">Aroma:</span> Dulces pascuas</li>
+                    <li><span class="font-semibold text-primary">Material:</span> Cera de soja, cera de palma en arena, color, pabilos encerados y base de ceramica</li>
+                </ul>
+                <div class="mt-4 text-right">
+                    <span class="text-xl text-primary font-bold">$10.50</span>
+                </div>
+            </div>
+        </div>
+        <!-- PRODUCTO 27: Velas Roja y Blanca --> 
+        <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+            <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                <img src="C:\Users\david\OneDrive\Escritorio\Velatella\vela_roja_y_blanca.png"
+                    alt="Vela Roja y Blanca" class="w-full h-full object-contain rounded-lg">
+            </div>
+            <div class="p-6">
+                <h3 class="text-2xl title-name mb-2">Velas clasicas Roja y Blanca</h3>
+                <p class="text-sm text-gray-700 mb-4">
+                    Dos tonos que simbolizan pasión y pureza. Esta vela de diseño clásico crea un ambiente elegante, 
+                    ideal para cenas, celebraciones o simplemente para acompañar una tarde tranquila junto al fuego.
+                </p>
+                <ul class="text-sm space-y-1 text-gray-700">
+                    <li><span class="font-semibold text-primary">Aroma:</span> Sandía y Vainilla</li>
+                    <li><span class="font-semibold text-primary">Material:</span> Cera de soja, pabilo encerado, color y fragancia.</li>
+                </ul>
+                <div class="mt-4 text-right">
+                    <span class="text-xl text-primary font-bold">Sandia $4.30, Vainilla $2.25</span>
+                </div>
+            </div>
+        </div>
+        <!-- PRODUCTO 28: Arbolito Navideño --> 
+        <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+            <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                <img src="C:\Users\david\OneDrive\Escritorio\Velatella\Arbol navideño.png"
+                    alt="Vela Roja y Blanca" class="w-full h-full object-contain rounded-lg">
+            </div>
+            <div class="p-6">
+                <h3 class="text-2xl title-name mb-2">Arbolito Navideño</h3>
+                <p class="text-sm text-gray-700 mb-4">
+                    Arbolito que simboliza la llegada de la fiestas navideñas, ideal para regalo y decoración en el hogar.
+                </p>
+                <ul class="text-sm space-y-1 text-gray-700">
+                    <li><span class="font-semibold text-primary">Aroma:</span> Dulces Pascuas</li>
+                    <li><span class="font-semibold text-primary">Material:</span> Cera de soja, pabilo encerado, color y fragancia.</li>
+                </ul>
+                <div class="mt-4 text-right">
+                    <span class="text-xl text-primary font-bold">$4.00</span>
+                </div>
+            </div>
+        </div>
+ <!-- PRODUCTO 28: Cerveza --> 
+        <div class="product-card rounded-xl overflow-hidden border-2 border-primary">
+            <div class="h-64 bg-amber-50 flex items-center justify-center p-4">
+                <img src="C:\Users\david\OneDrive\Escritorio\Velatella\Cerveza.png"
+                    alt="Vela Roja y Blanca" class="w-full h-full object-contain rounded-lg">
+            </div>
+            <div class="p-6">
+                <h3 class="text-2xl title-name mb-2">Cerveza</h3>
+                <p class="text-sm text-gray-700 mb-4">
+                    Perfecto regalo para los amigos y los amantes de una bien fria.
+                </p>
+                <ul class="text-sm space-y-1 text-gray-700">
+                    <li><span class="font-semibold text-primary">Aroma:</span> Fragancia de acuerdo a pedido</li>
+                    <li><span class="font-semibold text-primary">Material:</span> Cera en gel, Cera de palma, envase de cerveza reciclado, pabilo encerado, color y fragancia.</li>
+                </ul>
+                <div class="mt-4 text-right">
+                    <span class="text-xl text-primary font-bold">$8.00</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Pie de página con información de contacto o marca (Rústico Oscuro) -->
+    <footer class="bg-stone-900 text-white p-6 mt-10 shadow-inner">
+        <div class="max-w-7xl mx-auto text-center text-sm">
+            <p class="text-xs text-gray-400 mt-1">Fragancias disponibles: almendras, mandarina, bergamota, canela, mora roja, sandia, manzana, jazmin, coco, soy candel, franbueza, baby johnson, manzana cinnamon, lavanda, menta, rosas, maracuya, hojas de violeta glamour, frutos rojos, caramelo, café, jack daniels, piña, cedro floral, mocca, fresa, dulces pascuas, galleta de jengibre, chocolate, naranja, vainilla</p>
+        </div>
+            <p class="text-base font-bold mt-2">Contacto/Pedidos: <a href="https://wa.me/593994800067" target="_blank"
+                    class="text-secondary hover:text-amber-100 transition-colors">0994800067 (WhatsApp)</a></p>
+            <p class="text-xs text-gray-400 mt-1">Piezas únicas, hechas a mano con amor.</p>
+        </div>
+    </footer>
+
+
+
+</body>
+</html>
